@@ -1,0 +1,10 @@
+{
+  "name": "antora-playbook",
+  "version": "0.1.0",
+  "scripts": {
+    "build": "antora docs-site/antora-playbook.yml"
+  },
+  "devDependencies": {
+    "antora": "^3.2.3"
+  }
+}
